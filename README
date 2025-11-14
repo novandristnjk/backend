@@ -1,16 +1,27 @@
-# 🚀 FastAPI Backend
+## 1. Setup & How to Run
 
-Backend ini dibangun menggunakan **FastAPI** dengan integrasi ke **MongoDB** menggunakan **Motor**.  
-Proyek ini juga sudah mendukung **autentikasi JWT**, **validasi data dengan Pydantic v2**, serta **konfigurasi environment** menggunakan `python-dotenv`.
+### A. Environment Setup
+#### 1) System Requirements
+- Python 3.11+
+- Conda/Anaconda (recommended for environment management)
 
----
-
-## 📦 Requirements
-
-Pastikan kamu sudah menggunakan **Python 3.10+** di sistem kamu.
-
-Instal semua dependencies menggunakan:
-
+#### 2) Set up Conda Environment
 ```bash
-pip install -r requirements.txt
+conda create -n <your_conda_environtment> python=3.11
+conda activate <your_conda_environtment>
+pip install -r /requirements.txt
 ```
+
+#### 2) Set up Conda Environment
+```bash
+conda create -n <your_conda_environtment> python=3.11
+conda activate <your_conda_environtment>
+pip install -r /requirements.txt
+```
+
+
+#### 3) Run API
+```bash
+python main.py
+```
+
